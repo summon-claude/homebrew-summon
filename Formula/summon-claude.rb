@@ -13,6 +13,8 @@ class SummonClaude < Formula
     sha256 cellar: :any, arm64_sequoia: "dd40e5ed1776c44032578f67994ecac449b98ed188b77ed16a7f0604f9b81059"
   end
 
+  deprecate! date: "2026-12-29", because: :repo_archived
+
   depends_on "rust" => :build
   depends_on "openssl@3"
   depends_on "python@3.13"
